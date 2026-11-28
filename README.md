@@ -1,6 +1,8 @@
 # Simoji for Mac
 
-[Download Simoji for Mac](https://simoji.ai/download) · [Current release and checksums](https://github.com/robotsimguy/simoji-downloads/releases/tag/mac-1.0.16)
+[Download Simoji for Mac](https://simoji.ai/download) · [Current release and checksums](https://github.com/robotsimguy/simoji-downloads/releases/tag/mac-1.0.17)
+
+Build 17 fixes G1 rough-terrain training and robot reset state on Apple Metal.
 
 Requires Apple silicon and macOS 15 or later. The signed and notarized installer sets up Simoji and its paired Isaac Lab environment. Internet access is needed for initial setup and account activation.
 
@@ -8,9 +10,9 @@ New eligible accounts can try Isaac Lab + Newton Premium free for seven days, th
 
 Beginner is coming soon at a planned US$29.99 one-time price. It is not available to purchase or activate yet.
 
-Use **More → Check for Updates** in Playground (also available in About). If your version has no working updater, run the current installer once over your existing app. No manual deletion is needed; the installer preserves your account and local Isaac Lab environment. Future releases use the update button.
+Use **More → Check for Updates** in Playground (also available in About). If your version has no working updater, run the current installer once over your existing app. No manual deletion is needed. Build 17 installs the paired Isaac Lab dev6 environment and preserves your account, settings, and previous editable SDK folder. The terminal commands switch to dev6; custom tasks remain in the previous SDK folder.
 
-Known issue in 1.0.16: a downloaded installer cache of about 423MB may remain after an update. The installed app and Isaac Lab environment work normally.
+Known issue: the downloaded installer cache may remain after an update. The installed app and Isaac Lab environment work normally.
 
 [Manage or cancel your subscription](https://account.simoji.ai/desktop/account) · [Support](https://simoji.ai/support) · [Terms](https://simoji.ai/terms) · [Privacy](https://simoji.ai/privacy)
 
