@@ -20,9 +20,9 @@ For updates, save your work, finish active jobs, close Simoji and run the newer 
 
 ## Mac
 
-[Download Simoji for Mac](https://simoji.ai/download) · [Current release and checksums](https://github.com/robotsimguy/simoji-downloads/releases/tag/mac-1.0.25)
+[Download Simoji for Mac](https://simoji.ai/download) · [Current release and checksums](https://github.com/robotsimguy/simoji-downloads/releases/tag/mac-1.0.28)
 
-Build 24 adds **Save in Cloud**, native project import/export dialogs, and a built-in local terminal (⌘J). The launch screen now says **Newton Physics Engine**.
+Version **1.0.28** improves terminal I/O and resizing, direct local imports, script-preserving Mac downloads and concurrent independent agent operations. Includes **Save in Cloud**, project import/export, and the **Newton Physics Engine** launch screen.
 
 Requires Apple silicon and macOS 15 or later. The signed and notarized installer sets up Simoji and its paired Isaac Lab environment. Internet access is needed for initial setup and account activation.
 
@@ -40,4 +40,4 @@ Release files are hosted at downloads.simoji.ai. This repository records release
 
 Contact: mustafa@simoji.ai
 
-Version 1.0.25 adds native terminal paste (⌘V, Edit → Paste, or Paste), quoted paths for copied Finder files, and local session logs. The terminal Log menu controls output capture and opens its log folder. Logs are not uploaded by Simoji.
+The terminal also supports native paste (⌘V, Edit → Paste, or Paste), quoted paths for copied Finder files, and local session logs. The terminal Log menu controls output capture and opens its log folder. Logs are not uploaded by Simoji.
