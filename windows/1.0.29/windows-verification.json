@@ -1,0 +1,41 @@
+{
+  "schema": 1,
+  "platform": "windows-x64",
+  "version": "1.0.29",
+  "source": "f3e5e3d6293519313c2130db09957e7627d3f72b",
+  "installer": {
+    "name": "Simoji-Windows-Setup-1.0.29.exe",
+    "bytes": 271495024,
+    "sha256": "35049eef9952faf32d6c782bab2075f4110ce4e07ae75823bbc4c43b4cdce03f",
+    "authenticode": "unsigned-preview"
+  },
+  "native_renderer": "gl",
+  "isaac_lab": "3.0.0",
+  "verified": {
+    "installed_app": true,
+    "all_installed_bundle_files_match_candidate": 3429,
+    "lighting_presets": 7,
+    "lighting_randomize_and_ai_controls": true,
+    "no_viewport_log_overlay": true,
+    "original_scene_and_account_preserved": true,
+    "selected_sdk_connector_refreshed": true,
+    "upstream_sdk_source_and_dependencies_preserved": true
+  },
+  "distance_rendering": {
+    "newton_versions": [
+      "1.8.0.dev0",
+      "1.6.1"
+    ],
+    "camera_distance_meters": [
+      8,
+      80,
+      260
+    ],
+    "opaque_and_transparent_materials": true,
+    "fog_disabled_in_studio": true,
+    "camera_relative_spotlight_disabled": true,
+    "upstream_newton_files_unchanged": true
+  },
+  "scope": "Installed native GL, retained shop zoom-out, Lighting UI, AI light selection and owned SDK connector refresh on the tested Windows NVIDIA machine. Training, inference, RTX and complete catalogue were not re-tested for this fog fix.",
+  "support": "mustafa@simoji.ai"
+}
