@@ -1,16 +1,20 @@
 # Simoji desktop downloads
 
-[Mac](https://simoji.ai/download#mac-download) · [Windows](https://simoji.ai/windows)
+[Mac](https://simoji.ai/download#mac-download) · [Windows](https://simoji.ai/#windows)
 
 ## Windows
 
-[Download Simoji for Windows](https://downloads.simoji.ai/windows-1.0.29/Simoji-Windows-Setup-1.0.29.exe) · [Setup and requirements](https://simoji.ai/windows) · [Release and checksums](https://github.com/robotsimguy/simoji-downloads/releases/tag/windows-1.0.29)
+[Download Simoji for Windows](https://downloads.simoji.ai/windows-1.0.32/Simoji-Windows-Setup-1.0.32.exe) · [Setup and requirements](https://simoji.ai/#windows) · [Release and checksums](https://github.com/robotsimguy/simoji-downloads/releases/tag/windows-1.0.32)
 
-Windows desktop preview **1.0.29** uses original upstream Newton and Warp, native GL rendering, and an optional RTX renderer on compatible hardware. It includes an embedded local terminal and a connector for a prepared official Isaac Lab 3.0.0 checkout. The bundled Windows SDK works without connecting an existing checkout.
+Windows desktop preview **1.0.32** uses upstream Newton and Warp, native GL rendering, and optional RTX on compatible hardware. The **unsigned** installer is 271,536,426 bytes (271.5 MB). SHA-256: `f26daf2a4e1384c3c9d86db6d771bbe3bd57577934f7fd4f4a7c03eb46e14ff4`.
 
-Requires Windows 11 x64, a supported NVIDIA GPU and current drivers for CUDA workflows, and internet for initial setup and account activation. The Windows preview installer is unsigned. New eligible Premium accounts receive seven days free, then US$49/year; a payment method is required and AI provider usage is separate.
+The local terminal and connected SDK job controls remain available before sign-in, across account changes and after simulator access expires. Multiple terminal sessions preserve each shell and its work when switching. Premium activates Playground; Save in Cloud requires sign-in. After online verification, a protected cached simulator grant can work offline until its actual expiry; sign-out and reported server revocation remove that grant.
 
-Version 1.0.29 restores **Lighting** presets and Randomize, removes the studio distance fog and camera-relative spotlight that washed out scenes when zooming out, and moves full diagnostic logs into an explicit Diagnostics window. Installed checks covered the retained shop at near/far zoom, all installed files, Lighting controls, AI light selection and the existing official SDK connector refresh. Separate native GL fixtures checked opaque and transparent materials at 8, 80 and 260 metres on Newton 1.8 and 1.6.1. Training, inference and RTX were not re-tested for this rendering fix. [Sanitized verification](windows/1.0.29/windows-verification.json).
+Version 1.0.32 removes fixed movement and batch caps, adds paginated catalogue searches, and connects compatible custom Isaac Lab environments through capability checks. Python 3.10 or later, external virtual environments and Conda can be selected with `--python` or `--environment`. Source and installed dependencies are preserved; compatibility depends on the required SDK APIs and packages. For shared environments use the full installed Simoji `isaaclab.exe` launcher; an activated environment's own bare command can bypass the connection. The Python control client is available inside the connected SDK process.
+
+The bundled Windows SDK remains available through normal setup. **More → Isaac Lab** opens its folder. Supported training and playback workflows use terminal commands; Clear scene ends the selected connected run. The release retains the matte studio-floor lighting fix and simpler interface. [Sanitized verification](windows/1.0.32/windows-verification.json) records the tested installation and feature scope.
+
+Requires Windows 11 x64, a supported NVIDIA GPU and current drivers for CUDA workflows, and internet for initial setup, account activation and uncached assets. New eligible Premium accounts receive seven days free, then US$49/year; a payment method is required and AI provider usage is separate.
 
 For updates, save your work, finish active jobs, close Simoji and run the newer website installer. Windows does not currently have the Mac in-app update flow.
 

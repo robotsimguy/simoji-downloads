@@ -1,0 +1,44 @@
+{
+  "schema": 1,
+  "platform": "windows-x64",
+  "version": "1.0.32",
+  "source": "95720311225996b54c06df062621bb0d6ce7c995",
+  "installer": {
+    "name": "Simoji-Windows-Setup-1.0.32.exe",
+    "bytes": 271536426,
+    "sha256": "f26daf2a4e1384c3c9d86db6d771bbe3bd57577934f7fd4f4a7c03eb46e14ff4",
+    "authenticode": "unsigned-preview"
+  },
+  "verified": {
+    "installed_app": true,
+    "installed_bundle_files_match_candidate": 3430,
+    "account_scene_and_sdk_selection_preserved": true,
+    "focused_source_checks": 268,
+    "two_real_installed_terminal_sessions": true,
+    "closing_one_terminal_preserves_the_other": true,
+    "installed_robot_search_pages": [
+      30,
+      30
+    ],
+    "movement_batch_selection_schema_caps_removed": true,
+    "compiled_sdk_launcher_help_exit_code": 0,
+    "source_newton_gl_a2d_and_g1": true,
+    "source_cuda_cartpole": true
+  },
+  "changes": [
+    "Local terminal and Windows-local SDK controls remain available across account changes; paid Playground and cloud access retain account ownership.",
+    "Multiple independent terminal sessions retain their processes and scrollback.",
+    "Physical movement values use actual policy limits; object batches and selections remove arbitrary caps; catalogue search is paginated.",
+    "SDK connections check capabilities and accept compatible edited checkouts, external Python environments and Conda.",
+    "Isaac Lab menu opens the SDK folder; obsolete SDK management, Return to Playground and Diagnostics UI removed.",
+    "Retains the matte checker-floor lighting correction from 1.0.30."
+  ],
+  "limits": [
+    "Unsigned preview; Windows security prompts can still appear.",
+    "Clean Windows-user installation and Mac acceptance were not performed.",
+    "Account transitions were covered by isolated fixtures; the real user account was not signed out.",
+    "Compatibility checks do not establish successful training on every dependency combination.",
+    "Lighting correction is inherited from the earlier release; no new lighting acceptance is claimed for this publication."
+  ],
+  "support": "mustafa@simoji.ai"
+}
