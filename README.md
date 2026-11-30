@@ -20,9 +20,9 @@ For updates, save your work, finish active jobs, close Simoji and run the newer 
 
 ## Mac
 
-[Download Simoji for Mac](https://simoji.ai/download) · [Current release and checksums](https://github.com/robotsimguy/simoji-downloads/releases/tag/mac-1.0.28)
+[Download Simoji for Mac](https://simoji.ai/download) · [Current release and checksums](https://github.com/robotsimguy/simoji-downloads/releases/tag/mac-1.0.29)
 
-Version **1.0.28** improves terminal I/O and resizing, direct local imports, script-preserving Mac downloads and concurrent independent agent operations. Includes **Save in Cloud**, project import/export, and the **Newton Physics Engine** launch screen.
+Version **1.0.29** fixes first-use Codex/Claude setup and broken CLI installations, opens assistants from Connect AI CLI, and repairs downloaded-app connection issues.
 
 Requires Apple silicon and macOS 15 or later. The signed and notarized installer sets up Simoji and its paired Isaac Lab environment. Internet access is needed for initial setup and account activation.
 
