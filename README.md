@@ -20,24 +20,22 @@ For updates, save your work, finish active jobs, close Simoji and run the newer 
 
 ## Mac
 
-[Download Simoji for Mac](https://simoji.ai/download) · [Current release and checksums](https://github.com/robotsimguy/simoji-downloads/releases/tag/mac-1.0.29)
+[Download Newton + Isaac Lab for Mac](https://simoji.ai/#mac) · [Current release and checksums](https://github.com/robotsimguy/simoji-downloads/releases/tag/mac-1.0.30)
 
-Version **1.0.29** fixes first-use Codex/Claude setup and broken CLI installations, opens assistants from Connect AI CLI, and repairs downloaded-app connection issues.
+Version **1.0.30** adds **Use ChatGPT Credit** and **Use My API Key** directly to the bottom bar. The compact native Astra panel shows the existing account balance and supported models. **Add Credit** opens the website. Credit balances refresh when you return to the app. The playground window is titled **Newton**.
 
-Requires Apple silicon and macOS 15 or later. The signed and notarized installer sets up Simoji and its paired Isaac Lab environment. Internet access is needed for initial setup and account activation.
+Local simulation and local project saves are **free**. No simulator subscription or payment card is required. Optional **Sync and Storage** is purchased separately on the website at **US$4.99/month for 100 GB**. Signing in alone does not start a subscription. **Auto-Sync saved projects** can be paused while keeping manual Sync now available.
 
-New eligible accounts can try Isaac Lab + Newton Premium free for seven days, then US$49/year, renewing annually until canceled. A payment method is required. Cancel before the trial ends to avoid the first annual charge. AI provider usage is billed separately.
+AI credit is a one-time website top-up, shared across compatible signed-in devices. Usage is charged at the model provider’s standard cost plus 10%; this is separate from a ChatGPT subscription or OpenAI API account. Compatible iPhone/iPad TestFlight builds can use the same account balance. You can also use your own provider API key.
 
-Beginner is coming soon at a planned US$29.99 one-time price. It is not available to purchase or activate yet.
+Requires Apple silicon and macOS 15 or later. The Developer ID signed, Apple-notarized combined installer includes the app and matching Isaac Lab dev7 environment. Initial installation and uncached assets need internet. Normal interactive Isaac Lab training and playback open in the app’s existing Playground.
 
-Use **More → Check for Updates** in Playground (also available in About). If your version has no working updater, run the current installer once over your existing app. No manual deletion is needed. Build 24 installs the paired Isaac Lab dev7 environment and preserves your account, settings, and previous editable SDK folder. The terminal commands switch to dev7; custom tasks remain in the previous SDK folder. Ordinary training and playback commands now open live tasks in Simoji even when started by a coding agent without an interactive input terminal.
+Use **More → Check for Updates**, or run the current installer over the existing app. Save edits and finish training first. Your projects, settings and existing editable SDK folders are preserved. Mac29’s CLI installation, repair, native paste and local terminal logs remain available. Log capture is controlled in the terminal Log menu and stays on your Mac.
 
-Known issue: the downloaded installer cache may remain after an update. The installed app and Isaac Lab environment work normally.
+Known limitation retained from dev7: the existing viewer transfer limit is 128 MiB; some large terrain tasks need a later SDK update. The exact release pair and downloaded installer were tested on Apple M5 with warm caches; M1 hardware, a fresh macOS account, convergence and heavy-scene typing latency were not tested.
 
-[Manage or cancel your subscription](https://account.simoji.ai/desktop/account) · [Support](https://simoji.ai/support) · [Terms](https://simoji.ai/terms) · [Privacy](https://simoji.ai/privacy)
+[Account and billing](https://account.simoji.ai/desktop/account) · [Support](https://simoji.ai/support) · [Terms](https://simoji.ai/terms) · [Privacy](https://simoji.ai/privacy)
 
-Release files are hosted at downloads.simoji.ai. This repository records release information, checksums, and verification records. Credentials and private source code are not stored here. Third-party software remains under its respective licenses, included with the app and Isaac Lab archive.
+Release files are hosted at downloads.simoji.ai. This repository records release information, checksums and verification. Private credentials and source code are not stored here. Third-party licenses are included with the downloads.
 
 Contact: mustafa@simoji.ai
-
-The terminal also supports native paste (⌘V, Edit → Paste, or Paste), quoted paths for copied Finder files, and local session logs. The terminal Log menu controls output capture and opens its log folder. Logs are not uploaded by Simoji.
