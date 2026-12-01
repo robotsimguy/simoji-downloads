@@ -28,7 +28,7 @@ Mac33 adds one-tap Open for installed robots and fixes terminal launchers when a
 
 Mac32 adds robot and checkpoint catalog updates, Mac checkpoint import, and private checkpoint sync with compatible iPhone and iPad builds. Accepted robot layouts survive scene rebuilds. The AI agent retains follow-up task context through native SDK sessions while the app remains running.
 
-Version **1.0.35** includes **Use ChatGPT Credit** and **Use My API Key** directly to the bottom bar. The compact native Astra panel shows the existing account balance and supported models. **Add Credit** opens the website. Credit balances refresh when you return to the app. The playground window is titled **Newton**.
+Version **1.0.35** uses a compact **•••** menu for agent settings, AI credit, and API-key options. Model selection, usage rates, and the balance appear in credit settings. The Playground window is titled **Newton**.
 
 Local simulation and local project saves are **free**. No simulator subscription or payment card is required. Optional **Sync and Storage** is purchased separately on the website at **US$4.99/month for 100 GB**. Signing in alone does not start a subscription. **Auto-Sync saved projects** can be paused while keeping manual Sync now available.
 
