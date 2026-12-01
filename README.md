@@ -20,9 +20,11 @@ For updates, save your work, finish active jobs, close Simoji and run the newer 
 
 ## Mac
 
-[Download Newton + Isaac Lab for Mac](https://simoji.ai/#mac) · [Current release and checksums](https://github.com/robotsimguy/simoji-downloads/releases/tag/mac-1.0.31)
+[Download Newton + Isaac Lab for Mac](https://simoji.ai/#mac) · [Current release and checksums](https://github.com/robotsimguy/simoji-downloads/releases/tag/mac-1.0.32)
 
-Version **1.0.31** includes **Use ChatGPT Credit** and **Use My API Key** directly to the bottom bar. The compact native Astra panel shows the existing account balance and supported models. **Add Credit** opens the website. Credit balances refresh when you return to the app. The playground window is titled **Newton**.
+Mac32 adds robot and checkpoint catalog updates, Mac checkpoint import, and private checkpoint sync with compatible iPhone and iPad builds. Accepted robot layouts survive scene rebuilds. The AI agent retains follow-up task context through native SDK sessions while the app remains running.
+
+Version **1.0.32** includes **Use ChatGPT Credit** and **Use My API Key** directly to the bottom bar. The compact native Astra panel shows the existing account balance and supported models. **Add Credit** opens the website. Credit balances refresh when you return to the app. The playground window is titled **Newton**.
 
 Local simulation and local project saves are **free**. No simulator subscription or payment card is required. Optional **Sync and Storage** is purchased separately on the website at **US$4.99/month for 100 GB**. Signing in alone does not start a subscription. **Auto-Sync saved projects** can be paused while keeping manual Sync now available.
 
@@ -32,7 +34,7 @@ Requires Apple silicon and macOS 15 or later. The Developer ID signed, Apple-not
 
 Use **More → Check for Updates**, or run the current installer over the existing app. Save edits and finish training first. Your projects, settings and existing editable SDK folders are preserved. Terminal sessions preserve the launch environment and login-shell profiles. New Session creates an independent shell; switching and closing one preserves the others. Native paste and local terminal logs remain available. Log capture is controlled in the terminal Log menu and stays on your Mac.
 
-Isaac Lab dev8 supports larger native viewer updates, more efficient rough-terrain rendering and corrected Metal heightfield contacts. Finished jobs retain their ended status. The exact release pair, downloaded installer, focused terrain/contact checks and five-G1 two-iteration live smoke were tested on Apple M5 with warm caches; M1 hardware, a fresh macOS account, convergence and heavy-scene typing latency were not tested.
+Isaac Lab dev8 supports larger native viewer updates, more efficient rough-terrain rendering and corrected Metal heightfield contacts. Finished jobs retain their ended status. The current release notes link the exact artifact checksums and verification results. Testing scope and remaining limits are recorded in release-verification.json.
 
 [Account and billing](https://account.simoji.ai/desktop/account) · [Support](https://simoji.ai/support) · [Terms](https://simoji.ai/terms) · [Privacy](https://simoji.ai/privacy)
 
