@@ -19,6 +19,8 @@ Requires Windows 11 x64, a supported NVIDIA GPU and current drivers for CUDA wor
 For updates, save your work, finish active jobs, close Simoji and run the newer website installer. Windows does not currently have the Mac in-app update flow.
 
 ## Mac
+Mac37 isolates checkpoint selection by robot instance and measures grouped drive durations in simulation time.
+
 Mac36 improves imported-robot collisions and USD loading, makes held camera drags more reliable, and adds coordinated robot motion with timing measured on physics control periods.
 
 Mac35 adds shared environment catalog support, improved robot controls and camera panning, clearer Sync access, and lower-cost AI model choices.
@@ -26,11 +28,11 @@ Mac35 adds shared environment catalog support, improved robot controls and camer
 Mac33 adds one-tap Open for installed robots and fixes terminal launchers when apps are moved or SDK Python is unavailable.
 
 
-[Download Newton + Isaac Lab for Mac](https://simoji.ai/#mac) · [Current release and checksums](https://github.com/robotsimguy/simoji-downloads/releases/tag/mac-1.0.36)
+[Download Newton + Isaac Lab for Mac](https://simoji.ai/#mac) · [Current release and checksums](https://github.com/robotsimguy/simoji-downloads/releases/tag/mac-1.0.37)
 
 Mac32 adds robot and checkpoint catalog updates, Mac checkpoint import, and private checkpoint sync with compatible iPhone and iPad builds. Accepted robot layouts survive scene rebuilds. The AI agent retains follow-up task context through native SDK sessions while the app remains running.
 
-Version **1.0.36** uses a compact **•••** menu for agent settings, AI credit, and API-key options. Model selection, usage rates, and the balance appear in credit settings. The Playground window is titled **Newton**.
+Version **1.0.37** uses a compact **•••** menu for agent settings, AI credit, and API-key options. Model selection, usage rates, and the balance appear in credit settings. The Playground window is titled **Newton**.
 
 Local simulation and local project saves are **free**. No simulator subscription or payment card is required. Optional **Sync and Storage** is purchased separately on the website at **US$4.99/month for 100 GB**. Signing in alone does not start a subscription. **Auto-Sync saved projects** can be paused while keeping manual Sync now available.
 
